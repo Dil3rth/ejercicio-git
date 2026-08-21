@@ -1,2 +1,2 @@
 Hola, estoy aprendiendo Git
-Cambio en main
+Cambio para revertir
